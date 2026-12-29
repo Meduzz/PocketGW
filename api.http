@@ -1,0 +1,4 @@
+### List models
+GET /v1/models
+Host: localhost:7070
+Authorization: Bearer asdf
